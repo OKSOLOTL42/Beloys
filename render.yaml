@@ -1,6 +1,0 @@
-services:
-  - type: web
-    name: veteran-belous-site
-    runtime: static
-    buildCommand: echo "No build step required"
-    staticPublishPath: .
